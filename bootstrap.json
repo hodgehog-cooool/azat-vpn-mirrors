@@ -1,6 +1,9 @@
 {
   "schema": 1,
   "api_bases": [
+    "https://exterior-dose-richmond-partially.trycloudflare.com",
+    "https://beaches-stockings-renaissance-logging.trycloudflare.com",
+    "https://temperature-rachel-problems-guided.trycloudflare.com",
     "https://e8273ce63b1b63f7-48-103-171-35.serveousercontent.com",
     "https://6a1c22307e9ff8.app.lhr.life"
   ],
@@ -18,9 +21,12 @@
   "relays": [],
   "own_tunnel": "",
   "live_api_bases": [
+    "https://exterior-dose-richmond-partially.trycloudflare.com",
+    "https://beaches-stockings-renaissance-logging.trycloudflare.com",
+    "https://temperature-rachel-problems-guided.trycloudflare.com",
     "https://e8273ce63b1b63f7-48-103-171-35.serveousercontent.com",
     "https://6a1c22307e9ff8.app.lhr.life"
   ],
-  "api_url": "https://e8273ce63b1b63f7-48-103-171-35.serveousercontent.com",
-  "updated": "2026-11-28T21:14:31Z"
+  "api_url": "https://exterior-dose-richmond-partially.trycloudflare.com",
+  "updated": "2026-11-28T21:14:45Z"
 }
