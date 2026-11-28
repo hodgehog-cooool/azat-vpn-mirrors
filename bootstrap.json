@@ -4,8 +4,8 @@
     "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
     "https://accessed-suit-candidates-machinery.trycloudflare.com",
     "https://done-welding-verified-dallas.trycloudflare.com",
-    "https://8ce68dfc0d470d.app.lhr.life",
-    "https://f6cbe0b730a6f01e-78-17-138-114.serveousercontent.com"
+    "https://f8d3e9519e15e4d8-78-17-138-114.serveousercontent.com",
+    "https://8ce68dfc0d470d.app.lhr.life"
   ],
   "vpn_endpoints": [
     "78.17.138.114:51822"
@@ -24,8 +24,9 @@
     "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
     "https://accessed-suit-candidates-machinery.trycloudflare.com",
     "https://done-welding-verified-dallas.trycloudflare.com",
+    "https://f8d3e9519e15e4d8-78-17-138-114.serveousercontent.com",
     "https://8ce68dfc0d470d.app.lhr.life"
   ],
   "api_url": "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
-  "updated": "2026-11-28T19:37:44Z"
+  "updated": "2026-11-28T19:37:57Z"
 }
