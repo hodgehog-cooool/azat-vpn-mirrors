@@ -1,11 +1,10 @@
 {
   "schema": 1,
   "api_bases": [
-    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
-    "https://accessed-suit-candidates-machinery.trycloudflare.com",
-    "https://done-welding-verified-dallas.trycloudflare.com",
-    "https://866cb205d4b7ee0d-78-17-138-114.serveousercontent.com",
-    "https://35ed2e3bd0a96c.app.lhr.life"
+    "https://exterior-dose-richmond-partially.trycloudflare.com",
+    "https://beaches-stockings-renaissance-logging.trycloudflare.com",
+    "https://temperature-rachel-problems-guided.trycloudflare.com",
+    "https://a7d55249f6c746.app.lhr.life"
   ],
   "vpn_endpoints": [
     "78.17.138.114:51822"
@@ -21,12 +20,11 @@
   "relays": [],
   "own_tunnel": "",
   "live_api_bases": [
-    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
-    "https://accessed-suit-candidates-machinery.trycloudflare.com",
-    "https://done-welding-verified-dallas.trycloudflare.com",
-    "https://866cb205d4b7ee0d-78-17-138-114.serveousercontent.com",
-    "https://35ed2e3bd0a96c.app.lhr.life"
+    "https://exterior-dose-richmond-partially.trycloudflare.com",
+    "https://beaches-stockings-renaissance-logging.trycloudflare.com",
+    "https://temperature-rachel-problems-guided.trycloudflare.com",
+    "https://a7d55249f6c746.app.lhr.life"
   ],
-  "api_url": "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
-  "updated": "2026-11-28T22:42:43Z"
+  "api_url": "https://exterior-dose-richmond-partially.trycloudflare.com",
+  "updated": "2026-11-28T22:47:04Z"
 }
