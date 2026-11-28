@@ -3,7 +3,9 @@
   "api_bases": [
     "https://cow-museum-lat-scholarship.trycloudflare.com",
     "https://composite-salary-perspectives-sector.trycloudflare.com",
-    "https://skirt-por-underground-jackie.trycloudflare.com"
+    "https://skirt-por-underground-jackie.trycloudflare.com",
+    "https://caa0c7d1f4799fa3-48-103-171-35.serveousercontent.com",
+    "https://697eae904f8583.app.lhr.life"
   ],
   "vpn_endpoints": [
     "78.17.138.114:51822"
@@ -21,8 +23,10 @@
   "live_api_bases": [
     "https://cow-museum-lat-scholarship.trycloudflare.com",
     "https://composite-salary-perspectives-sector.trycloudflare.com",
-    "https://skirt-por-underground-jackie.trycloudflare.com"
+    "https://skirt-por-underground-jackie.trycloudflare.com",
+    "https://caa0c7d1f4799fa3-48-103-171-35.serveousercontent.com",
+    "https://697eae904f8583.app.lhr.life"
   ],
   "api_url": "https://cow-museum-lat-scholarship.trycloudflare.com",
-  "updated": "2026-11-28T16:58:30Z"
+  "updated": "2026-11-28T16:58:43Z"
 }
