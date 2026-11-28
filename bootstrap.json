@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "api_bases": [
-    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
-    "https://accessed-suit-candidates-machinery.trycloudflare.com",
-    "https://done-welding-verified-dallas.trycloudflare.com",
-    "https://057c7ecd02bab90a-78-17-138-114.serveousercontent.com",
-    "https://505f3f47bb287f.app.lhr.life"
+    "https://cow-museum-lat-scholarship.trycloudflare.com",
+    "https://composite-salary-perspectives-sector.trycloudflare.com",
+    "https://skirt-por-underground-jackie.trycloudflare.com",
+    "https://048425cf4214db.app.lhr.life",
+    "https://2e7b494b32872321-48-103-171-35.serveousercontent.com"
   ],
   "vpn_endpoints": [
     "78.17.138.114:51822"
@@ -21,12 +21,11 @@
   "relays": [],
   "own_tunnel": "",
   "live_api_bases": [
-    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
-    "https://accessed-suit-candidates-machinery.trycloudflare.com",
-    "https://done-welding-verified-dallas.trycloudflare.com",
-    "https://057c7ecd02bab90a-78-17-138-114.serveousercontent.com",
-    "https://505f3f47bb287f.app.lhr.life"
+    "https://cow-museum-lat-scholarship.trycloudflare.com",
+    "https://composite-salary-perspectives-sector.trycloudflare.com",
+    "https://skirt-por-underground-jackie.trycloudflare.com",
+    "https://048425cf4214db.app.lhr.life"
   ],
-  "api_url": "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
-  "updated": "2026-11-28T19:58:08Z"
+  "api_url": "https://cow-museum-lat-scholarship.trycloudflare.com",
+  "updated": "2026-11-28T20:00:51Z"
 }
