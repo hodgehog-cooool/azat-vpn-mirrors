@@ -1,11 +1,10 @@
 {
   "schema": 1,
   "api_bases": [
-    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
-    "https://accessed-suit-candidates-machinery.trycloudflare.com",
-    "https://done-welding-verified-dallas.trycloudflare.com",
-    "https://7063f4b3631f899e-78-17-138-114.serveousercontent.com",
-    "https://9767f8cf4ccc88.app.lhr.life"
+    "https://foreign-politics-proposition-relaxation.trycloudflare.com",
+    "https://hong-allied-exceptional-wearing.trycloudflare.com",
+    "https://capacity-tray-handhelds-karen.trycloudflare.com",
+    "https://757cc18695bb2d.app.lhr.life"
   ],
   "vpn_endpoints": [
     "78.17.138.114:51822"
@@ -21,12 +20,10 @@
   "relays": [],
   "own_tunnel": "",
   "live_api_bases": [
-    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
-    "https://accessed-suit-candidates-machinery.trycloudflare.com",
-    "https://done-welding-verified-dallas.trycloudflare.com",
-    "https://7063f4b3631f899e-78-17-138-114.serveousercontent.com",
-    "https://9767f8cf4ccc88.app.lhr.life"
+    "https://foreign-politics-proposition-relaxation.trycloudflare.com",
+    "https://hong-allied-exceptional-wearing.trycloudflare.com",
+    "https://capacity-tray-handhelds-karen.trycloudflare.com"
   ],
-  "api_url": "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
-  "updated": "2026-11-29T23:50:28Z"
+  "api_url": "https://foreign-politics-proposition-relaxation.trycloudflare.com",
+  "updated": "2026-11-29T23:57:54Z"
 }
