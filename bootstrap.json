@@ -1,11 +1,10 @@
 {
   "schema": 1,
   "api_bases": [
-    "https://tampa-contractors-analysts-reporter.trycloudflare.com",
-    "https://supreme-increase-treasurer-deleted.trycloudflare.com",
-    "https://expression-submitting-postposted-render.trycloudflare.com",
-    "https://ac3c21c86f3f842c-48-103-171-35.serveousercontent.com",
-    "https://c44bfc4943c42b.app.lhr.life"
+    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
+    "https://accessed-suit-candidates-machinery.trycloudflare.com",
+    "https://done-welding-verified-dallas.trycloudflare.com",
+    "https://d9dd706d18fe13.app.lhr.life"
   ],
   "vpn_endpoints": [
     "78.17.138.114:51822"
@@ -21,12 +20,11 @@
   "relays": [],
   "own_tunnel": "",
   "live_api_bases": [
-    "https://tampa-contractors-analysts-reporter.trycloudflare.com",
-    "https://supreme-increase-treasurer-deleted.trycloudflare.com",
-    "https://expression-submitting-postposted-render.trycloudflare.com",
-    "https://ac3c21c86f3f842c-48-103-171-35.serveousercontent.com",
-    "https://c44bfc4943c42b.app.lhr.life"
+    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
+    "https://accessed-suit-candidates-machinery.trycloudflare.com",
+    "https://done-welding-verified-dallas.trycloudflare.com",
+    "https://d9dd706d18fe13.app.lhr.life"
   ],
-  "api_url": "https://tampa-contractors-analysts-reporter.trycloudflare.com",
-  "updated": "2026-11-29T17:46:20Z"
+  "api_url": "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
+  "updated": "2026-11-29T17:55:34Z"
 }
