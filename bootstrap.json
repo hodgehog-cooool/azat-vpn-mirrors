@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "api_bases": [
-    "https://knowledgestorm-foam-brave-interactive.trycloudflare.com",
-    "https://entering-cartoon-facilitate-sources.trycloudflare.com",
-    "https://strange-pdf-portfolio-get.trycloudflare.com",
-    "https://69d78c0f73d3bd27-48-103-171-35.serveousercontent.com",
-    "https://95f68feebd92af.app.lhr.life"
+    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
+    "https://accessed-suit-candidates-machinery.trycloudflare.com",
+    "https://done-welding-verified-dallas.trycloudflare.com",
+    "https://db3e95a6ac385292-78-17-138-114.serveousercontent.com",
+    "https://4e26cb67c97551.app.lhr.life"
   ],
   "vpn_endpoints": [
     "78.17.138.114:51822"
@@ -21,12 +21,11 @@
   "relays": [],
   "own_tunnel": "",
   "live_api_bases": [
-    "https://knowledgestorm-foam-brave-interactive.trycloudflare.com",
-    "https://entering-cartoon-facilitate-sources.trycloudflare.com",
-    "https://strange-pdf-portfolio-get.trycloudflare.com",
-    "https://69d78c0f73d3bd27-48-103-171-35.serveousercontent.com",
-    "https://95f68feebd92af.app.lhr.life"
+    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
+    "https://accessed-suit-candidates-machinery.trycloudflare.com",
+    "https://done-welding-verified-dallas.trycloudflare.com",
+    "https://db3e95a6ac385292-78-17-138-114.serveousercontent.com"
   ],
-  "api_url": "https://knowledgestorm-foam-brave-interactive.trycloudflare.com",
-  "updated": "2026-11-30T05:14:17Z"
+  "api_url": "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
+  "updated": "2026-11-30T05:14:36Z"
 }
