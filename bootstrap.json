@@ -1,11 +1,10 @@
 {
   "schema": 1,
   "api_bases": [
-    "https://hits-activation-immigrants-walker.trycloudflare.com",
-    "https://angela-curriculum-gamecube-sku.trycloudflare.com",
-    "https://demand-briefs-commit-learn.trycloudflare.com",
-    "https://cdf64e1f90ad30f0-48-103-171-35.serveousercontent.com",
-    "https://e055c5a3433317.app.lhr.life"
+    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
+    "https://accessed-suit-candidates-machinery.trycloudflare.com",
+    "https://done-welding-verified-dallas.trycloudflare.com",
+    "https://d3d282b029869b.app.lhr.life"
   ],
   "vpn_endpoints": [
     "78.17.138.114:51822"
@@ -21,12 +20,11 @@
   "relays": [],
   "own_tunnel": "",
   "live_api_bases": [
-    "https://hits-activation-immigrants-walker.trycloudflare.com",
-    "https://angela-curriculum-gamecube-sku.trycloudflare.com",
-    "https://demand-briefs-commit-learn.trycloudflare.com",
-    "https://cdf64e1f90ad30f0-48-103-171-35.serveousercontent.com",
-    "https://e055c5a3433317.app.lhr.life"
+    "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
+    "https://accessed-suit-candidates-machinery.trycloudflare.com",
+    "https://done-welding-verified-dallas.trycloudflare.com",
+    "https://d3d282b029869b.app.lhr.life"
   ],
-  "api_url": "https://hits-activation-immigrants-walker.trycloudflare.com",
-  "updated": "2026-12-01T01:36:12Z"
+  "api_url": "https://resorts-earlier-lottery-instrumentation.trycloudflare.com",
+  "updated": "2026-12-01T01:41:11Z"
 }
