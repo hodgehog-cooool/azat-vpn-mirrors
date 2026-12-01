@@ -4,8 +4,8 @@
     "https://lots-extensive-calendars-confidentiality.trycloudflare.com",
     "https://bon-occurrence-moscow-footage.trycloudflare.com",
     "https://regression-wild-strings-hosted.trycloudflare.com",
-    "https://79a38152ed688c.app.lhr.life",
-    "https://38738f1ede345c6a-48-103-171-35.serveousercontent.com"
+    "https://f6c1df4704b154bb-48-103-171-35.serveousercontent.com",
+    "https://79a38152ed688c.app.lhr.life"
   ],
   "vpn_endpoints": [
     "78.17.138.114:51822"
@@ -24,8 +24,9 @@
     "https://lots-extensive-calendars-confidentiality.trycloudflare.com",
     "https://bon-occurrence-moscow-footage.trycloudflare.com",
     "https://regression-wild-strings-hosted.trycloudflare.com",
+    "https://f6c1df4704b154bb-48-103-171-35.serveousercontent.com",
     "https://79a38152ed688c.app.lhr.life"
   ],
   "api_url": "https://lots-extensive-calendars-confidentiality.trycloudflare.com",
-  "updated": "2026-12-01T20:42:19Z"
+  "updated": "2026-12-01T20:42:32Z"
 }
